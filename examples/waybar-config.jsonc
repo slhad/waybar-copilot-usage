@@ -1,0 +1,10 @@
+{
+  "custom/copilot-usage": {
+    "exec-if": "/usr/bin/sh -lc 'test -f \\\"$HOME/.local/share/opencode/auth.json\\\" || test -f \\\"$HOME/.config/opencode/copilot-quota-token.json\\\"'",
+    "exec": "/usr/bin/python3 \"$HOME/dev/git/waybar-copilot-usage/copilot_usage.py\" --waybar --format '{icon_styled} {percent_used}% {time_icon} {days_left}d'",
+    "return-type": "json",
+    "interval": 300,
+    "on-click": "/usr/bin/python3 \"$HOME/dev/git/waybar-copilot-usage/copilot_usage.py\" --clear-cache && /usr/bin/pkill -RTMIN+12 waybar",
+    "signal": 12
+  }
+}
