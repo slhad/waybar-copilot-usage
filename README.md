@@ -7,6 +7,9 @@ It stays dependency-free and prefers the same working personal Copilot source th
 - OpenCode runtime `auth.json`
 - `GET /copilot_internal/user`
 
+<img width="160" height="56" alt="image" src="https://github.com/user-attachments/assets/71ed68c9-f573-4720-98b5-189b09e8c3f2" />
+
+
 It also supports:
 
 - optional managed-sidecar config for business or enterprise billing
